@@ -1,4 +1,4 @@
-# CSE 485 Final Project: Face Detection
+# Pet computer vision project: Face detection with WiderDataset
 
 This repository contains the runnable and tested code for the final project face-detection pipeline. The report contains the full problem setup, method explanation, results, and analysis
 
