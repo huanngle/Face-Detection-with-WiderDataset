@@ -1,0 +1,3 @@
+label_name,bbox_x,bbox_y,bbox_width,bbox_height,image_name,image_width,image_height
+face,158,118,80,101,1_Handshaking_Handshaking_1_666.jpg,1024,768
+face,709,150,89,112,1_Handshaking_Handshaking_1_666.jpg,1024,768

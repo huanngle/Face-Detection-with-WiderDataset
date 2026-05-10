@@ -1,0 +1,4 @@
+label_name,bbox_x,bbox_y,bbox_width,bbox_height,image_name,image_width,image_height
+face,183,213,115,155,49_Greeting_peoplegreeting_49_12.jpg,1024,695
+face,395,346,84,117,49_Greeting_peoplegreeting_49_12.jpg,1024,695
+face,662,54,99,133,49_Greeting_peoplegreeting_49_12.jpg,1024,695

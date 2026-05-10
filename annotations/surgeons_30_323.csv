@@ -1,0 +1,4 @@
+label_name,bbox_x,bbox_y,bbox_width,bbox_height,image_name,image_width,image_height
+face,92,152,152,186,30_Surgeons_Surgeons_30_323.jpg,1024,1537
+face,502,43,253,312,30_Surgeons_Surgeons_30_323.jpg,1024,1537
+face,54,1124,661,413,30_Surgeons_Surgeons_30_323.jpg,1024,1537

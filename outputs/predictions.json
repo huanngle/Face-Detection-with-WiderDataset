@@ -1,0 +1,305 @@
+{
+  "baseline": {
+    "1_Handshaking_Handshaking_1_666.jpg": [
+      {
+        "box": [
+          361,
+          342,
+          323,
+          323
+        ],
+        "score": 104329.0,
+        "source": "frontal"
+      },
+      {
+        "box": [
+          693,
+          157,
+          100,
+          100
+        ],
+        "score": 10000.0,
+        "source": "frontal"
+      },
+      {
+        "box": [
+          154,
+          117,
+          97,
+          97
+        ],
+        "score": 9409.0,
+        "source": "frontal"
+      }
+    ],
+    "22_Picnic_Picnic_22_364.jpg": [
+      {
+        "box": [
+          481,
+          437,
+          36,
+          36
+        ],
+        "score": 1296.0,
+        "source": "frontal"
+      }
+    ],
+    "23_Shoppers_Shoppers_23_218.jpg": [],
+    "30_Surgeons_Surgeons_30_323.jpg": [
+      {
+        "box": [
+          543,
+          679,
+          182,
+          182
+        ],
+        "score": 33124.0,
+        "source": "frontal"
+      }
+    ],
+    "49_Greeting_peoplegreeting_49_12.jpg": [
+      {
+        "box": [
+          215,
+          223,
+          114,
+          114
+        ],
+        "score": 12996.0,
+        "source": "frontal"
+      },
+      {
+        "box": [
+          392,
+          342,
+          105,
+          105
+        ],
+        "score": 11025.0,
+        "source": "frontal"
+      }
+    ]
+  },
+  "tuned": {
+    "1_Handshaking_Handshaking_1_666.jpg": [
+      {
+        "box": [
+          693,
+          157,
+          100,
+          100
+        ],
+        "score": 10000.0,
+        "source": "frontal"
+      },
+      {
+        "box": [
+          154,
+          117,
+          97,
+          97
+        ],
+        "score": 9409.0,
+        "source": "frontal"
+      }
+    ],
+    "22_Picnic_Picnic_22_364.jpg": [
+      {
+        "box": [
+          481,
+          437,
+          36,
+          36
+        ],
+        "score": 1296.0,
+        "source": "frontal"
+      }
+    ],
+    "23_Shoppers_Shoppers_23_218.jpg": [],
+    "30_Surgeons_Surgeons_30_323.jpg": [],
+    "49_Greeting_peoplegreeting_49_12.jpg": [
+      {
+        "box": [
+          215,
+          223,
+          114,
+          114
+        ],
+        "score": 12996.0,
+        "source": "frontal"
+      },
+      {
+        "box": [
+          392,
+          342,
+          105,
+          105
+        ],
+        "score": 11025.0,
+        "source": "frontal"
+      }
+    ]
+  },
+  "mtcnn": {
+    "1_Handshaking_Handshaking_1_666.jpg": [
+      {
+        "box": [
+          710,
+          155,
+          77,
+          101
+        ],
+        "score": 0.9996294975280762,
+        "source": "mtcnn"
+      },
+      {
+        "box": [
+          158,
+          114,
+          77,
+          100
+        ],
+        "score": 0.9998997449874878,
+        "source": "mtcnn"
+      }
+    ],
+    "22_Picnic_Picnic_22_364.jpg": [
+      {
+        "box": [
+          202,
+          472,
+          41,
+          58
+        ],
+        "score": 0.9986159801483154,
+        "source": "mtcnn"
+      },
+      {
+        "box": [
+          770,
+          570,
+          36,
+          54
+        ],
+        "score": 0.9989688396453857,
+        "source": "mtcnn"
+      },
+      {
+        "box": [
+          489,
+          438,
+          31,
+          34
+        ],
+        "score": 0.999972939491272,
+        "source": "mtcnn"
+      },
+      {
+        "box": [
+          259,
+          475,
+          19,
+          32
+        ],
+        "score": 0.9741495251655579,
+        "source": "mtcnn"
+      },
+      {
+        "box": [
+          495,
+          371,
+          15,
+          19
+        ],
+        "score": 0.9987021684646606,
+        "source": "mtcnn"
+      }
+    ],
+    "23_Shoppers_Shoppers_23_218.jpg": [
+      {
+        "box": [
+          759,
+          482,
+          18,
+          24
+        ],
+        "score": 0.9985517859458923,
+        "source": "mtcnn"
+      },
+      {
+        "box": [
+          207,
+          526,
+          15,
+          22
+        ],
+        "score": 0.9965783953666687,
+        "source": "mtcnn"
+      },
+      {
+        "box": [
+          458,
+          525,
+          13,
+          16
+        ],
+        "score": 0.9908722043037415,
+        "source": "mtcnn"
+      }
+    ],
+    "30_Surgeons_Surgeons_30_323.jpg": [
+      {
+        "box": [
+          487,
+          25,
+          271,
+          335
+        ],
+        "score": 0.9955123066902161,
+        "source": "mtcnn"
+      },
+      {
+        "box": [
+          80,
+          170,
+          134,
+          161
+        ],
+        "score": 0.9989269375801086,
+        "source": "mtcnn"
+      }
+    ],
+    "49_Greeting_peoplegreeting_49_12.jpg": [
+      {
+        "box": [
+          664,
+          47,
+          111,
+          129
+        ],
+        "score": 0.9673113226890564,
+        "source": "mtcnn"
+      },
+      {
+        "box": [
+          188,
+          221,
+          94,
+          128
+        ],
+        "score": 0.9995754361152649,
+        "source": "mtcnn"
+      },
+      {
+        "box": [
+          396,
+          348,
+          77,
+          102
+        ],
+        "score": 0.9999873638153076,
+        "source": "mtcnn"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+method,tp,fp,fn,precision,recall,f1,mean_runtime_ms
+baseline,5,2,20,0.7143,0.2000,0.3125,232.94
+mtcnn,15,0,10,1.0000,0.6000,0.7500,149.66
+tuned,5,0,20,1.0000,0.2000,0.3333,51.72

@@ -1,0 +1,10 @@
+label_name,bbox_x,bbox_y,bbox_width,bbox_height,image_name,image_width,image_height
+face,203,469,37,57,22_Picnic_Picnic_22_364.jpg,1024,768
+face,487,435,36,40,22_Picnic_Picnic_22_364.jpg,1024,768
+face,765,574,40,52,22_Picnic_Picnic_22_364.jpg,1024,768
+face,693,345,25,28,22_Picnic_Picnic_22_364.jpg,1024,768
+face,494,367,19,25,22_Picnic_Picnic_22_364.jpg,1024,768
+face,257,467,27,44,22_Picnic_Picnic_22_364.jpg,1024,768
+face,341,407,17,20,22_Picnic_Picnic_22_364.jpg,1024,768
+face,793,417,21,23,22_Picnic_Picnic_22_364.jpg,1024,768
+face,506,306,12,16,22_Picnic_Picnic_22_364.jpg,1024,768
